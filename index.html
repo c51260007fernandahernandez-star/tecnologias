@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciencia y Tecnología</title>
+
+    <!--
+        PROYECTO: Ciencia y Tecnología
+        Tema: Cómo la tecnología impulsa la ciencia
+        Fecha: 22 de octubre de 2026
+    -->
+
+    <style>
+        /* 1. Estilos generales de la página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #586797;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* 2. Contenedor principal */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* 3. Encabezado y nombre */
+        header {
+            background-color: #ffffff;
+            padding: 20px;
+            border-bottom: 2px solid #eeeeee;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #245b78;
+            text-decoration: none;
+        }
+
+        /* 4. Menú de navegación */
+        nav {
+            float: right;
+            margin-top: 10px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-left: 15px;
+        }
+
+        nav ul li a {
+            color: #555555;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #168aad;
+        }
+
+        .active {
+            color: #245b78;
+        }
+
+        /* 5. Sección de bienvenida */
+        .hero {
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.4),
+                rgba(0, 0, 0, 0.4)
+            ), #245b78;
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* 6. Botón */
+        .cta-button {
+            display: inline-block;
+            background-color: #168aad;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .cta-button:hover {
+            background-color: #126782;
+        }
+
+        /* 7. Secciones de información */
+        .content-section {
+            background-color: #ffffff;
+            padding: 30px;
+            margin-top: 30px;
+            border: 1px solid #dddddd;
+        }
+
+        .content-section h2 {
+            font-size: 32px;
+            color: #245b78;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .content-section p {
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        /* Ejemplos de ciencia y tecnología */
+        .tarjetas {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            flex: 1;
+            background-color: #eef7fa;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .tarjeta h3 {
+            color: #245b78;
+        }
+
+        /* 8. Pie de página */
+        footer {
+            background-color: #333333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+
+        /* 9. Ajustes para celulares */
+        @media (max-width: 768px) {
+            nav {
+                float: none;
+                margin-top: 15px;
+            }
+
+            nav ul li {
+                margin-left: 0;
+                margin-right: 10px;
+            }
+
+            .tarjetas {
+                flex-direction: column;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Encabezado de la página -->
+    <header>
+        <div class="container">
+            <a href="#inicio" class="logo">Ciencia y Tecnología</a>
+
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#ciencia">Ciencia</a></li>
+                    <li><a href="#tecnologia">Tecnología</a></li>
+                    <li><a href="#inteligencia artificial">IA</a></li>
+                    <li><a href="#astronomia">astronomia</a></li>
+                    <li><a href="#robotica">robotica</a></li>
+                    <li><a href="#conclusion">conclusion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 10. Bienvenida -->
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container">
+                <h1>Ciencias y Tecnologías</h1>
+                <p>Cómo la tecnología ayuda a la ciencia en la vida cotidiana</p>
+                <a href="#ciencia" class="cta-button">Conocer más</a>
+            </div>
+        </section>
+
+        <!-- Información sobre la ciencia -->
+        <section class="content-section container" id="ciencia">
+            <h2>¿Qué es la ciencia?</h2>
+
+            <p>
+                La ciencia nos ayuda a entender cómo funcionan las cosas.
+                Para aprender, se hacen investigaciones, observaciones
+                y experimentos. Gracias a ella se han descubierto muchas
+                cosas que usamos actualmente.
+
+                ayuda principalmente a comprender cómo funciona el universo, resolver problemas cotidianos y 
+                mejorar nuestra calidad de vida mediante el conocimiento comprobable y el desarrollo tecnológico
+             
+             
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_T9BFCTm2HqAoJas0ZMDwEaA40TBMBh7vsXv6v_cyyQ&s=10" alt="imagen de la ciencia">
+            </p>
+
+            <p>
+                En las clases de STEAM se realizan proyectos prácticos e interdisciplinarios 
+                para resolver problemas reales combinando la creatividad con el pensamiento lógico.
+                <img src=""
+            </p>
+           
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Computadoras</h3>
+                    <p>
+                       sirven principalmente para procesar, almacenar y transmitir información a gran velocidad, lo que permite
+                       automatizar tareas, comunicarnos y resolver problemas complejos en casi cualquier ámbito de la vida.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Robótica</h3>
+                    <p>
+                        sirve para diseñar, construir y programar máquinas (robots) capaces de realizar tareas de forma automática o semiautomática, 
+                        ayudando a las personas en trabajos repetitivos, peligrosos o de alta precisión.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Experimentos</h3>
+                    <p>
+                        son pruebas prácticas que sirven para observar fenómenos, comprobar ideas y entender cómo funciona el 
+                        mundo mediante la acción directa, especialmente útiles en la ciencia y las clases STEAM.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Relación entre las dos -->
+        <section class="content-section container" id="tecnologia"
+            <h2>Tecnologia</h2>
+
+            <p>
+                La ciencia y la tecnología trabajan juntas porque
+                los descubrimientos científicos pueden utilizarse
+                para crear nuevas herramientas. Por ejemplo, los
+                conocimientos sobre electricidad permiten construir
+                aparatos electrónicos.
+            </p>
+
+            <p>
+               Nos permite comprender cómo funciona el mundo a través de experimentos prácticos que comprueban ideas y generan conocimiento, el cual es procesado y potenciado por las 
+               computadoras para diseñar y programar máquinas mediante la robótica; finalmente, las clases STEAM integran todas estas áreas junto con el arte y las matemáticas para 
+               que los estudiantes aprendan creando soluciones reales a problemas cotidianos.
+            </p>
+        </section>
+
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Proyecto de Ciencia y Tecnología</p>
+        <p>STEAM I - 2026</p>
+    </footer>
+
+    <!-- IA -->
+        <section class="content-section container" id="inteligencia artificial">
+            <h2>Inteligencia Artificial</h2>
+
+            <p>
+                Rama de la informática que permite a las computadoras realizar tareas que normalmente requieren inteligencia humana, como aprender, 
+                razonar, reconocer imágenes, entender el lenguaje y tomar decisiones.
+                
+                A diferencia de un programa tradicional que solo sigue instrucciones fijas paso a paso, la IA analiza grandes 
+                cantidades de datos para identificar patrones y mejorar su desempeño con la experiencia.
+            </p>
+
+            <p>
+                los 3 tipos principales son:
+            </p>
+
+           <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>IA Estrecha (ANI)</h3>
+                    <p>
+                        diseñada y entrenada para realizar una sola tarea específica con gran precisión, 
+                        pero no puede hacer nada fuera de lo que fue programada.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>IA General (AGI)</h3>
+                    <p>
+                        IA teórica que tendría una inteligencia igual a la de un ser humano, 
+                        capaz de entender, aprender, razonar y aplicar conocimientos en cual
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Super inteligencia (ASI)</h3>
+                    <p> 
+                        Es un concepto hipotético de una IA que superaría por completo la inteligencia humana en todos los aspectos: 
+                        creatividad, resolución de problemas científicos complejos, habilidades sociales y toma de decisiones
+                    </p>
+                </div>
+            </div>
+        </section>
+    
+        <!-- astronomia -->
+        <section class="content-section container" id="astronomia">
+            <h2>Astronomia</h2>
+
+            <p>
+                Ciencia que estudia todo lo que existe fuera de la atmósfera de la Tierra, 
+                incluyendo los planetas, las estrellas, las galaxias, los agujeros negros y el origen y evolución del universo.
+                
+                Es una de las ciencias más antiguas de la humanidad y se apoya en otras disciplinas 
+                como la física, las matemáticas y la química para entender cómo se mueven, de qué están hechos y cómo evolucionan los cuerpos celestes.
+            
+                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF18FPIg60J6fJxhU61OKYFRNFqQqnczWWxLEIQEUy_w&s=10" alt="imagen de astronomia">
+            </p>
+
+            <p>
+                Entre sus objetos de estudio se encuentran los planetas, las estrellas, las galaxias, los cometas y los agujeros negros.
+                A través de telescopios, satélites y otros instrumentos, los astrónomos recopilan información que permite conocer mejor el origen, la composición
+                y la evolución del universo. Esta disciplina también contribuye al estudio del sistema solar y al descubrimiento de planetas que se encuentran fuera de él.
+            </p>
+
+            <p>
+                La astronomía se relaciona con la tecnología porque necesita instrumentos avanzados para observar objetos que están a enormes distancias de la Tierra.
+             Los telescopios espaciales, por ejemplo, permiten obtener imágenes y datos que serían difíciles de conseguir desde la superficie terrestre.
+                Importancia: ayuda a comprender nuestro lugar en el universo, impulsa la investigación científica y favorece el desarrollo de instrumentos que también pueden utilizarse en otras áreas.
+                Ejemplo: el telescopio espacial James Webb permite observar galaxias lejanas y estudiar la formación de estrellas y sistemas planetarios.
+            </p>
+
+            <p>
+                ¿Qué estudia la astronomía?
+                
+                El Sistema Solar: El Sol, los planetas (como Tierra, Marte o Júpiter), sus lunas, asteroides y cometas.
+                
+                Estrellas y galaxias: Cómo nacen, brillan y mueren las estrellas, así como las enormes agrupaciones de millones de estrellas llamadas galaxias (como nuestra Vía Láctea).
+                
+                Fenómenos cósmicos: Eclipses, supernovas, agujeros negros, materia oscura y el origen del universo (como la teoría del Big Bang).
+
+        <!-- robotica -->
+        <section class="content-section container" id="robotica">
+            <h2>Robotica</h2>
+            <p>
+                La robótica es una rama multidisciplinaria de la ciencia y la ingeniería dedicada al diseño, construcción, programación, 
+                operación y aplicación de robots, es decir, máquinas automatizadas capaces de realizar tareas físicas en el mundo real con distintos grados 
+                de autonomía, ya sea siguiendo instrucciones preprogramadas o tomando decisiones mediante sistemas de Inteligencia Artificial.
+                para que un robot funcione de manera integral, esta disciplina une el conocimiento de diversas áreas tecnológicas y científicas
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPlpKwpd4lT9vXdYR7N7oGguC-SukMIuhpemxDeSsXJw&s=10" alt="imagen de la robotica">
+
+          <!-- Conclusión -->
+        <section class="content-section container" id="conclusion"> 
+            <h2>Conclusión</h2>
+
+            <p>
+                La ciencia y la tecnología son dos disciplinas estrechamente conectadas que impulsan el progreso humano: 
+                la ciencia busca comprender cómo funciona el mundo y el universo, mientras que la tecnología aplica ese conocimiento para crear herramientas y soluciones prácticas.
+                Aunque suelen mencionarse juntas, cada una tiene un objetivo distinto y se retroalimentan constantemente
+            </p>
+        </section>
+
+        <!-- Contacto -->
+        <section class="content-section container" id="contacto">
+            <h2>Sobre el proyecto</h2>
+
+            <p>
+                Proyecto de Ciencia y Tecnología.
+                STEAM I.
+
+                integrantes: Axel Valentin, Valeria, Naama Zamacona y Fernanda Hernandez
+            </p>
+
+            <p>Fecha: 30 de noviembre de 2026</p>
+        </section>
+    </main>
+
+</body>
+</html>
